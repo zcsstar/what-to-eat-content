@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "e235994a2aa1",
-  "revision": 30,
-  "publishedAt": "2026-12-11T23:40:50.560Z",
-  "pack": "packs/e235994a2aa1.json",
+  "version": "f51f2d7d810f",
+  "revision": 31,
+  "publishedAt": "2026-12-12T00:30:41.591Z",
+  "pack": "packs/f51f2d7d810f.json",
   "recipes": 301,
   "images": {
     "dishes/hero/ants-climbing-a-tree": "694c9053bfa7",
