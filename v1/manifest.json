@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "f51f2d7d810f",
-  "revision": 31,
-  "publishedAt": "2026-12-12T00:30:41.591Z",
-  "pack": "packs/f51f2d7d810f.json",
-  "recipes": 301,
+  "version": "0de46be0fd0f",
+  "revision": 32,
+  "publishedAt": "2026-12-12T05:33:50.084Z",
+  "pack": "packs/0de46be0fd0f.json",
+  "recipes": 281,
   "images": {
     "dishes/hero/ants-climbing-a-tree": "694c9053bfa7",
     "dishes/hero/asparagus-prawns": "e3af5951ff18",
