@@ -81,6 +81,12 @@
         margin: 0 auto 1.5rem;
         color: var(--muted);
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
       .store {
         display: inline-block;
         background: var(--orange);
@@ -166,8 +172,13 @@
           <p class="lead">
             按人数、时间和家里的食材，搭配一整餐家常菜：荤素、主食、汤都替你配好，步骤清清楚楚，还能读给你听。
           </p>
-          <a class="store" href="https://apps.apple.com/app/id6826026839">在 App Store 下载</a>
-          <p class="note">iPhone 版已上架；安卓版正在 Google Play 测试，即将上架。</p>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/app/id6826026839">在 App Store 下载</a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.cheez.chisha"
+              >在 Google Play 下载</a
+            >
+          </div>
+          <p class="note">iPhone 和安卓手机都能用。</p>
         </div>
         <div class="shots" aria-label="App 截图">
           <img
@@ -229,12 +240,15 @@
             A whole home-cooked meal in one tap, for your diners, your time and the ingredients you
             have: mains, sides, rice and soup put together, with clear steps it can read aloud.
           </p>
-          <a class="store" href="https://apps.apple.com/app/id6826026839"
-            >Download on the App Store</a
-          >
-          <p class="note">
-            On iPhone now; the Android version is in testing on Google Play and coming soon.
-          </p>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/app/id6826026839"
+              >Download on the App Store</a
+            >
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.cheez.chisha"
+              >Get it on Google Play</a
+            >
+          </div>
+          <p class="note">For iPhone and Android.</p>
         </div>
         <div class="shots" aria-label="Screenshots">
           <img
